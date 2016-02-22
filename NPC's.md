@@ -7,8 +7,8 @@ In this page you will find all the NPC's you will meet during your journey.
 
 ### [3. Dummy Dwarf](Dummy Dwarf)
 
-### 4. Wise Dwarf
-If we talk to him he will tell us that he can't help us but that in the mine there are some tools that may be helpful to us, but that dummy might be playing with them and we should give him somehing if we want to take any of the tools.
+### [4. Wise Dwarf](Wise Dwarf)
+
 
 ### 5. Troll
 The troll will be sitting under the bridge and won't let us pass. He won't attack us unless we attack him. To defeat him he should kill him with the card spear.
