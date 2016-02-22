@@ -1,0 +1,2 @@
+#Card Soldier
+The card soldier is in the wonderland castle, he is desperately looking for red paint and a brush to pain all the rose, because he is afraid that the Queen of hearths will cut his head off otherwise.
