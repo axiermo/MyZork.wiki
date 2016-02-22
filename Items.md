@@ -1,7 +1,7 @@
 In this page you will find all the pickable items that you will find during this adventure.
 
-### 1.Candy
-This item is obtained from the candy made house. If you give this item to the dummy dwarf he will lent you the shovel in exchange.
+### [1.Candy](Candy)
+
 
 ### 2.Shovel
 This item is used Tom Thumb's garden to find Tom Thumb's hat. 
