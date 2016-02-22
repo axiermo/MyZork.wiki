@@ -1,1 +1,1 @@
-![World Map](http://imgur.com/jmQraM1)
+![World Map](http://i.imgur.com/jmQraM1.png)
