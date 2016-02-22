@@ -22,7 +22,7 @@ In this page you will find all the pickable items that you will find during this
 ### [8. Tom Thumb hat](Tom Thumb hat)
 
 
-### [9. A very big white cardboard](A very big white cardboard)
+### [9. A very big white cardboard](A very big white carboard)
 
 
 ### 10. A card disguise
