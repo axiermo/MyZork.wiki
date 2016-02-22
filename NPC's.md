@@ -3,7 +3,7 @@ In this page you will find all the NPC's you will meet during your journey.
 ### [1. Dorothy](Dorothy)
 
 ### 2. Tom Thumb
-Tom Thumb will be in his garden, he will tell us that his dog has buried his hat somewhere and that he is desperetaly looking for it, he even says that he would lent us his 7 inch boots if we give him his hat.
+
 
 ### 3. Dummy Dwarf
 He will be in the mine, if we bring him some candy he will give us his shovel as a grateful act.
