@@ -1,1 +1,1 @@
-![World Map](http://prntscr.com/a6kprc)
+![World Map](http://imgur.com/jmQraM1)
