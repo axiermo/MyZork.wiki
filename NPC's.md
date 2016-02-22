@@ -10,8 +10,8 @@ In this page you will find all the NPC's you will meet during your journey.
 ### [4. Wise Dwarf](Wise Dwarf)
 
 
-### 5. Troll
-The troll will be sitting under the bridge and won't let us pass. He won't attack us unless we attack him. To defeat him he should kill him with the card spear.
+### [5. Troll](Troll)
+
 
 ### 6. Wolf
 The wolf will be in the forest. He will kill us on sight so our best chance to kill him is to knock him off with the troll club.
