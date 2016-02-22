@@ -6,8 +6,8 @@ In this page you will find all the pickable items that you will find during this
 ### [2.Shovel](Shovel)
 
 
-### 3.Wolf Skin
-You take this after you defeat the World. It is the only one thing that the Great Wizard of Oz is asking you in exchange for taking you back home.
+### [3.Wolf Skin](Wolf Skin)
+
 
 ### 4.Troll Club
 With this you will be able to kill the wolf as it will knock him off and will be a really easy job to kill him.
