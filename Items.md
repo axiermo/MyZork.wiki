@@ -9,8 +9,8 @@ In this page you will find all the pickable items that you will find during this
 ### [3.Wolf Skin](Wolf Skin)
 
 
-### 4.Troll Club
-With this you will be able to kill the wolf as it will knock him off and will be a really easy job to kill him.
+### [4.Troll Club](Troll Club)
+
 
 ### 5.Soldier Belongings
 You will find this item in the castle garden. After examining it, you will get three items from it: a brush,red paint, a hearth shaped hat and some stamps.
