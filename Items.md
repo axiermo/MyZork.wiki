@@ -15,8 +15,7 @@ With this you will be able to kill the wolf as it will knock him off and will be
 ### 5.Soldier Belongings
 You will find this item in the castle garden. After examining it, you will get three items from it: a brush,red paint, a hearth shaped hat and some stamps.
 
-### 6.Card Spear
-The card Soldier will lend you his spear if you give him back his brush and his red paint. With this you will be able to kill the troll and take his club.
+### [6.Card Spear](Card Spear)
 
 ### 7. 7 inch boots
 The seven inch boots are really usefull, they allow you to travel anywhere you want in just a single movement. Also this allow you to cross the troll bridge and the forest without being noticed by either the troll or the wolf.
