@@ -3,8 +3,8 @@ In this page you will find all the pickable items that you will find during this
 ### [1.Candy](Candy)
 
 
-### 2.Shovel
-This item is used Tom Thumb's garden to find Tom Thumb's hat. 
+### [2.Shovel](Shovel)
+
 
 ### 3.Wolf Skin
 You take this after you defeat the World. It is the only one thing that the Great Wizard of Oz is asking you in exchange for taking you back home.
