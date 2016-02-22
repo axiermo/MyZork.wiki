@@ -22,8 +22,8 @@ In this page you will find all the pickable items that you will find during this
 ### [8. Tom Thumb hat](Tom Thumb hat)
 
 
-### 9. A very big white cardboard
-Dorothy gives you this after you finish talking with her, she tells you that it might be useful.
+### [9. A very big white cardboard](A very big white cardboard)
+
 
 ### 10. A card disguise
 If you combine the hearth shaped hat, with the very big white cardboard and the stamps you will get a card disguise, which will allow you to enter the Wonderland's castle.
