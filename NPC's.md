@@ -13,8 +13,8 @@ In this page you will find all the NPC's you will meet during your journey.
 ### [5. Troll](Troll)
 
 
-### 6. Wolf
-The wolf will be in the forest. He will kill us on sight so our best chance to kill him is to knock him off with the troll club.
+### [6. Wolf](Wolf)
+
 
 ### 7. Wizard of Oz
 He will tell us that he bring us here in order to kill the wolf, and that before bringing us home he will just ask for the wolf skin in exchange.
