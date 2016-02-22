@@ -17,8 +17,7 @@ In this page you will find all the pickable items that you will find during this
 
 ### [6.Card Spear](Card Spear)
 
-### 7. 7 inch boots
-The seven inch boots are really usefull, they allow you to travel anywhere you want in just a single movement. Also this allow you to cross the troll bridge and the forest without being noticed by either the troll or the wolf.
+### 7. 7 leagues boots
 
 ### 8. Tom Thumb hat
 This item is buried in Tom Thumb's garden, you need the shovel to obtain it. In exchange Tom Thumb will give you the 7 inch boots.
