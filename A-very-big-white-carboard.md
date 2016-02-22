@@ -1,5 +1,5 @@
 #A very big white cardboard
-
+Dorothy gives you this after you finish talking with her, she tells you that it might be useful.
 
 
 ![Cardboard](http://www.edplus.com.au/resources/common/libexec/image.php?image=415)
