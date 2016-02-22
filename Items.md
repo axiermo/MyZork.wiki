@@ -25,8 +25,7 @@ In this page you will find all the pickable items that you will find during this
 ### [9. A very big white cardboard](A very big white carboard)
 
 
-### 10. A card disguise
-If you combine the hearth shaped hat, with the very big white cardboard and the stamps you will get a card disguise, which will allow you to enter the Wonderland's castle.
+### [10. A card disguise](Card Disguise)
 
 ### 11.  Other Items
 
