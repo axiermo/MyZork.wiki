@@ -17,7 +17,7 @@ In this page you will find all the pickable items that you will find during this
 
 ### [6.Card Spear](Card Spear)
 
-### 7. 7 leagues boots
+### [7. 7 leagues boots](7 inch boots)
 
 ### 8. Tom Thumb hat
 This item is buried in Tom Thumb's garden, you need the shovel to obtain it. In exchange Tom Thumb will give you the 7 inch boots.
