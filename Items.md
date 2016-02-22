@@ -32,3 +32,4 @@ If you combine the hearth shaped hat, with the very big white cardboard and the 
 
 ### 9.  Other Items
 
+[Go back to home page](Home)
