@@ -2,11 +2,10 @@ In this page you will find all the NPC's you will meet during your journey.
 
 ### [1. Dorothy](Dorothy)
 
-### 2. Tom Thumb
+### [2. Tom Thumb](Tom Thumb)
 
 
-### 3. Dummy Dwarf
-He will be in the mine, if we bring him some candy he will give us his shovel as a grateful act.
+### [3. Dummy Dwarf](Dummy Dwarf)
 
 ### 4. Wise Dwarf
 If we talk to him he will tell us that he can't help us but that in the mine there are some tools that may be helpful to us, but that dummy might be playing with them and we should give him somehing if we want to take any of the tools.
