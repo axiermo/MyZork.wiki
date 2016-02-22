@@ -12,8 +12,8 @@ In this page you will find all the pickable items that you will find during this
 ### [4.Troll Club](Troll Club)
 
 
-### 5.Soldier Belongings
-You will find this item in the castle garden. After examining it, you will get three items from it: a brush,red paint, a hearth shaped hat and some stamps.
+### [5.Soldier Belongings](Soldier Belongings)
+
 
 ### [6.Card Spear](Card Spear)
 
