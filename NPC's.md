@@ -16,8 +16,7 @@ In this page you will find all the NPC's you will meet during your journey.
 ### [6. Wolf](Wolf)
 
 
-### 7. Wizard of Oz
-He will tell us that he bring us here in order to kill the wolf, and that before bringing us home he will just ask for the wolf skin in exchange.
+### [7. Wizard of Oz]
 
 ### 8. Card Soldier
 The card soldier is in the wonderland castle, he is desperately looking for red paint and a brush to pain all the rose, because he is afraid that the Queen of hearths will cut his head off otherwise.
