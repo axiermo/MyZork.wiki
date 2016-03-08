@@ -1,4 +1,5 @@
 #A very big white cardboard
+<p align="justify">
 Dorothy gives you this after you finish talking with her, she tells you that it might be useful.
 
 
